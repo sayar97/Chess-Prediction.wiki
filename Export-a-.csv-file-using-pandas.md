@@ -1,1 +1,0 @@
-`chessDataset.to_csv('.../input/chessDataset.csv', sep = ';')`
