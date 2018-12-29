@@ -1,1 +1,0 @@
-`chessDataset = pd.read_csv('.../input/chessDataset.csv', sep = ';')`
